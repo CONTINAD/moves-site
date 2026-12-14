@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moves: a field guide to motion on the web</title>
+<meta name="description" content="Thirty web effects, each one live on the page, with notes on when to use them and when not to.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%232430F0%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2214%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22 font-weight=%22700%22%3E26%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <a href="#top" class="logo">Moves<sup>30</sup></a>
+  <span class="nav-mid">A field guide to motion on the web <i>·</i> <span data-fps>60 fps</span> <i>·</i> <span data-clock>00:00:00</span></span>
+  <button class="invert" data-invert data-magnetic type="button"><span class="mg-in">Invert</span></button>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <canvas class="hero-bg" data-flow aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="hero-k"><span>Vol. 01</span><span>Built in one night</span><span>Every effect on this page is live</span></p>
+    <h1 class="kin" data-kinetic>30 MOVES</h1>
+    <div class="hero-foot">
+      <p class="hero-l">Smooth scroll, shaders, particles, kinetic type and the restraint that holds them together. Move your cursor over the title.</p>
+      <div class="badge" data-badge></div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 split + odometer stats -->
+<section class="intro">
+  <div class="idx"><b>01–03</b> Smooth scroll · Split reveal · Odometer · and 27, Scramble</div>
+  <p class="big-p" data-split data-speed="0.92">Most sites that feel expensive do fewer things, slower, with more care. One idea per screen. One accent. Motion that answers you instead of performing at you.</p>
+  <div class="stats">
+    <div><span class="odo" data-odo="30">0</span><small>effects, all running here</small></div>
+    <div><span class="odo" data-odo="60">0</span><small>frames a second, the floor</small></div>
+    <div><span class="odo" data-odo="1">0</span><small>accent colour per screen</small></div>
+    <div><span class="scr" data-scramble="01#$@*">0 frameworks</span><small>vanilla JS + GSAP + three.js</small></div>
+  </div>
+</section>
+
+
+<!-- 28 reticle index -->
+<section class="index" data-reticle>
+  <div class="rt-side">
+    <div class="idx"><b>28</b> Reticle list · the index</div>
+    <div class="rt-big" data-rt-big>01</div>
+    <p class="rt-dont"><span>Don't use it for</span><b data-rt-dont>Nesting scroll containers</b></p>
+  </div>
+  <div class="rt-stage">
+    <span class="rt-bracket" aria-hidden="true"><i>(</i><i>)</i></span>
+    <ol class="rt-list">
+      <li class="rt-item" data-dont="Nesting scroll containers"><span class="rt-n">01</span><span class="rt-t">Smooth scroll</span><span class="rt-u">Lenis on GSAP's clock</span></li>
+      <li class="rt-item" data-dont="Every paragraph on the page"><span class="rt-n">02</span><span class="rt-t">Split reveal</span><span class="rt-u">Lines rise out of a mask</span></li>
+      <li class="rt-item" data-dont="Fonts without tabular figures"><span class="rt-n">03</span><span class="rt-t">Odometer</span><span class="rt-u">Digits roll to their value</span></li>
+      <li class="rt-item" data-dont="Body copy"><span class="rt-n">04</span><span class="rt-t">Particle morph</span><span class="rt-u">A word made of points</span></li>
+      <li class="rt-item" data-dont="Dark glass on dark type"><span class="rt-n">05</span><span class="rt-t">Glass over type</span><span class="rt-u">Refraction bends the headline</span></li>
+      <li class="rt-item" data-dont="Phones; it stacks under 800px"><span class="rt-n">06</span><span class="rt-t">Pinned horizontal</span><span class="rt-u">Vertical scroll, sideways travel</span></li>
+      <li class="rt-item" data-dont="Every single image"><span class="rt-n">07</span><span class="rt-t">Clip reveal</span><span class="rt-u">Images open from a slit</span></li>
+      <li class="rt-item" data-dont="More than eight per page"><span class="rt-n">08</span><span class="rt-t">Hover ripple</span><span class="rt-u">WebGL ripple and RGB split</span></li>
+      <li class="rt-item" data-dont="A dozen canvases at once"><span class="rt-n">09</span><span class="rt-t">Denoise</span><span class="rt-u">Pictures arrive like a diffusion model</span></li>
+      <li class="rt-item" data-dont="Small moving objects"><span class="rt-n">10</span><span class="rt-t">Ordered dither</span><span class="rt-u">Two colours, Bayer threshold</span></li>
+      <li class="rt-item" data-dont="A base layer not worth seeing"><span class="rt-n">11</span><span class="rt-t">Spotlight reveal</span><span class="rt-u">A second layer under the cursor</span></li>
+      <li class="rt-item" data-dont="More than one per page"><span class="rt-n">12</span><span class="rt-t">Velocity marquee</span><span class="rt-u">Speeds up and flips with scroll</span></li>
+      <li class="rt-item" data-dont="More than six cards"><span class="rt-n">13</span><span class="rt-t">Sticky stack</span><span class="rt-u">Statements that pile up</span></li>
+      <li class="rt-item" data-dont="Twice on one page"><span class="rt-n">14</span><span class="rt-t">Zoom through</span><span class="rt-u">The frame becomes the screen</span></li>
+      <li class="rt-item" data-dont="Anything under 300px"><span class="rt-n">15</span><span class="rt-t">ASCII render</span><span class="rt-u">Photographs as characters</span></li>
+      <li class="rt-item" data-dont="Tilts past ten degrees"><span class="rt-n">16</span><span class="rt-t">Tilt and glare</span><span class="rt-u">Cards lean toward the pointer</span></li>
+      <li class="rt-item" data-dont="Decorative squiggles"><span class="rt-n">17</span><span class="rt-t">Line draw</span><span class="rt-u">Diagrams draw as you scroll</span></li>
+      <li class="rt-item" data-dont="Fonts with no axes"><span class="rt-n">18</span><span class="rt-t">Kinetic type</span><span class="rt-u">Letters swell near the cursor</span></li>
+      <li class="rt-item" data-dont="Touch screens"><span class="rt-n">19</span><span class="rt-t">Cursor</span><span class="rt-u">A dot that becomes a label</span></li>
+      <li class="rt-item" data-dont="Big blocks of content"><span class="rt-n">20</span><span class="rt-t">Magnetic</span><span class="rt-u">Buttons lean toward you</span></li>
+      <li class="rt-item" data-dont="Opacity over 0.08"><span class="rt-n">21</span><span class="rt-t">Grain</span><span class="rt-u">Eight frames of film noise</span></li>
+      <li class="rt-item" data-dont="A badge that says nothing"><span class="rt-n">22</span><span class="rt-t">Spin badge</span><span class="rt-u">Circular text tied to scroll speed</span></li>
+      <li class="rt-item" data-dont="Waiting on it to do work"><span class="rt-n">23</span><span class="rt-t">View transition</span><span class="rt-u">A circular wipe from the click</span></li>
+      <li class="rt-item" data-dont="Big values; they read as bugs"><span class="rt-n">24</span><span class="rt-t">Parallax</span><span class="rt-u">Depth at 0.85 to 1.15 speed</span></li>
+      <li class="rt-item" data-dont="Browsers without support, unless it degrades to nothing"><span class="rt-n">25</span><span class="rt-t">Scroll timeline</span><span class="rt-u">A progress bar in pure CSS</span></li>
+      <li class="rt-item" data-dont="Passing it off as a gradient"><span class="rt-n">26</span><span class="rt-t">Flow field</span><span class="rt-u">Domain-warped noise, quantised</span></li>
+      <li class="rt-item" data-dont="Headlines"><span class="rt-n">27</span><span class="rt-t">Scramble</span><span class="rt-u">Codes decode into place</span></li>
+      <li class="rt-item" data-dont="Short lists"><span class="rt-n">28</span><span class="rt-t">Reticle list</span><span class="rt-u">A bracket picks the row</span></li>
+      <li class="rt-item" data-dont="Waits under half a second"><span class="rt-n">29</span><span class="rt-t">Loader as content</span><span class="rt-u">The wait names what's loading</span></li>
+      <li class="rt-item" data-dont="Fake numbers"><span class="rt-n">30</span><span class="rt-t">Live details</span><span class="rt-u">fps and a clock, actually live</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 04 particles -->
+<section class="particles">
+  <div class="idx light"><b>04</b> Particle morph · drag your cursor through the letters</div>
+  <canvas data-particles></canvas>
+  <p class="cap light">Fourteen thousand points sampled from the word itself. Scroll and they find the next one.</p>
+</section>
+
+<!-- 05 glass over type -->
+<section class="glass">
+  <canvas data-glass></canvas>
+  <div class="idx over"><b>05</b> Glass over type · real refraction, the headline is behind the glass</div>
+</section>
+
+<!-- 06 horizontal + clip + hover distort -->
+<section class="hs" data-hs>
+  <div class="hs-track">
+    <div class="hs-intro">
+      <div class="idx"><b>06–08</b> Pinned horizontal · Clip reveal · Hover ripple</div>
+      <h2 data-split>Scroll down, <span class="mu">travel sideways.</span></h2>
+      <p>Vertical scroll drives the strip. Hover a frame and the image ripples and splits into RGB.</p>
+    </div>
+    <figure class="hs-card" data-cursor="Hover"><div class="hd" data-hover="assets/out-hummingbird.jpg"></div><figcaption><b>Glass bird</b><span>macro</span></figcaption></figure>
+    <figure class="hs-card tall" data-cursor="Hover"><div class="hd" data-hover="assets/out-portrait.jpg"></div><figcaption><b>Fisherman</b><span>portrait</span></figcaption></figure>
+    <figure class="hs-card wide" data-cursor="Hover"><div class="hd" data-hover="assets/out-desert.jpg"></div><figcaption><b>Salt flats</b><span>aerial</span></figcaption></figure>
+    <figure class="hs-card" data-cursor="Hover"><div class="hd" data-hover="assets/out-fox.jpg"></div><figcaption><b>Fox, 1/12 scale</b><span>stop motion</span></figcaption></figure>
+    <figure class="hs-card wide" data-cursor="Hover"><div class="hd" data-hover="assets/out-tokyo.jpg"></div><figcaption><b>Blue hour tram</b><span>film still</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- 09 denoise -->
+<section class="denoise">
+  <div class="idx"><b>09</b> Denoise · images arrive the way a diffusion model makes them</div>
+  <div class="dn-grid">
+    <figure><canvas data-dn="assets/out-lighthouse.jpg"></canvas><figcaption>step 30/30</figcaption></figure>
+    <figure><canvas data-dn="assets/out-ramen.jpg"></canvas><figcaption>step 30/30</figcaption></figure>
+    <figure><canvas data-dn="assets/out-cat.jpg"></canvas><figcaption>step 30/30</figcaption></figure>
+  </div>
+  <p class="cap" data-speed="1.08">Blur from the texture's own mipmaps, colour noise on top, both shrink over 30 visible steps. Hover them: the noise comes back under the cursor.</p>
+</section>
+
+<!-- 10 spotlight + dither -->
+<section class="spot" data-spot data-cursor="Look">
+  <canvas class="spot-base" data-dither="assets/out-serverroom.jpg"></canvas>
+  <div class="rm-top"><img src="assets/out-serverroom.jpg" alt="An abandoned server room overgrown with ferns"></div>
+  <div class="idx over"><b>10–11</b> Ordered dither · Spotlight reveal · move over the picture</div>
+</section>
+
+<!-- 12 marquee -->
+<section class="mq" data-marquee>
+  <div class="mq-track">
+    <span>Smooth scroll</span><i>✳</i><span>Split reveal</span><i>✳</i><span>Particles</span><i>✳</i><span>Glass</span><i>✳</i><span>Denoise</span><i>✳</i><span>Dither</span><i>✳</i><span>Kinetic type</span><i>✳</i><span>Magnetic</span><i>✳</i>
+  </div>
+</section>
+
+<!-- 13 stack principles -->
+<section class="principles">
+  <div class="idx"><b>12–13</b> Velocity marquee (above, scroll fast) · Sticky stack</div>
+  <h2 class="pr-h" data-split>Five rules. <span class="mu">I build by them.</span></h2>
+  <div class="stack">
+    <article class="stack-card c1"><span>01</span><h3>One big idea per site.</h3><p>Name it in a sentence before writing code. If the idea doesn't come from the product, it's decoration.</p></article>
+    <article class="stack-card c2"><span>02</span><h3>Show the thing working.</h3><p>Real product, real numbers, honest zeros. A live demo beats three feature cards every time.</p></article>
+    <article class="stack-card c3"><span>03</span><h3>Restraint is the flex.</h3><p>One accent. Two typefaces. One orchestrated entrance, then motion only when someone touches something.</p></article>
+    <article class="stack-card c4"><span>04</span><h3>Type does the heavy lifting.</h3><p>Huge, tight, variable. Scale jumps of 2× or more between levels so hierarchy reads from across a room.</p></article>
+    <article class="stack-card c5"><span>05</span><h3>Look, critique, repeat.</h3><p>Screenshot at real sizes next to the references. Write down the three worst things. Fix. Do it again.</p></article>
+  </div>
+</section>
+
+<!-- 14 zoom through -->
+<section class="zoom" data-zoom>
+  <h2 class="zh-out zt1">Zoom</h2>
+  <div class="zh-frame"><img src="assets/out-jellyfish.jpg" alt="A giant glowing jellyfish drifting through a foggy city street at night"></div>
+  <h2 class="zh-out zt2">through</h2>
+  <div class="idx over zh-out"><b>14</b> Pin and scale · the frame becomes the screen</div>
+</section>
+
+<!-- 15 ascii -->
+<section class="ascii">
+  <div class="ascii-txt">
+    <div class="idx light"><b>15</b> ASCII render · live, from a photograph</div>
+    <h2 data-split>Same pixels, <span class="mu">different alphabet.</span></h2>
+    <p>Every frame: sample the image down to a grid, map brightness to a ramp of characters, add a slow shimmer so it breathes.</p>
+  </div>
+  <canvas data-ascii="assets/out-portrait.jpg"></canvas>
+</section>
+
+<!-- 16 tilt bento: pairings + palettes -->
+<section class="bento-s">
+  <div class="idx"><b>16</b> Tilt and glare · bento of the kit</div>
+  <div class="bento">
+    <div class="b b1" data-tilt><span class="bk">Pairing</span><p class="f1">Bricolage<br>Grotesque</p><p class="f1s">with JetBrains Mono for indices</p></div>
+    <div class="b b2" data-tilt><span class="bk">Palette</span><div class="sw"><i style="--c:#2430F0"></i><i style="--c:#0C0C0E"></i><i style="--c:#F3F1EC"></i></div><p>Klein-ish blue, ink, paper. One loud field, two quiet.</p></div>
+    <div class="b b3" data-tilt><span class="bk">Easing</span><svg viewBox="0 0 100 100" data-draw aria-label="expo out curve"><path d="M5 95 C 25 10, 40 6, 95 5"/></svg><p>expo.out for arrivals, 0.9–1.4s</p></div>
+    <div class="b b4" data-tilt><span class="bk">Spacing</span><div class="scale"><i></i><i></i><i></i><i></i><i></i><i></i></div><p>8 · 16 · 24 · 48 · 96 · 160</p></div>
+    <div class="b b5" data-tilt><img src="assets/out-sneaker.jpg" alt="An orange paper sneaker on concrete"><span class="bk on">Art direction</span></div>
+  </div>
+</section>
+
+<!-- 17 drawsvg process -->
+<section class="process">
+  <div class="idx"><b>17</b> Line draw · the build loop, drawn as you scroll</div>
+  <h2 class="pr2" data-split>Idea, build, look, fix. <span class="mu">Then again.</span></h2>
+  <div class="loop">
+    <svg class="loop-svg" data-draw aria-hidden="true">
+      <path d=""/>
+    </svg>
+    <ol class="loop-l">
+      <li><span>01</span><b>One idea</b><p>A sentence that could only belong to this product. No code until it exists.</p></li>
+      <li><span>02</span><b>Build fast</b><p>Static HTML, the effects you need and nothing else. Real art, real numbers.</p></li>
+      <li><span>03</span><b>Shoot it</b><p>1440 and 390, every scroll position, next to the three reference sites.</p></li>
+      <li><span>04</span><b>Fix the worst three</b><p>Write them down. Fix. Shoot again. Save the round. Repeat until morning.</p></li>
+    </ol>
+    <p class="loop-back">↺ back to 01</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="idx light"><b>18–30</b> Lenis · cursor · magnetic · grain · spin badge · view transition · parallax · CSS scroll timeline (the bar up top) · flow field · loader · live fps and clock</div>
+  <h2 class="foot-h">Make fewer things.<br><span class="mu">Make them move.</span></h2>
+  <div class="foot-row">
+    <a class="mag-btn" href="#top" data-magnetic><span class="mg-in">Back to the top</span></a>
+    <button class="mag-btn ghost" data-invert data-magnetic type="button"><span class="mg-in">Invert the page</span></button>
+  </div>
+  <p class="foot-s">Moves, vol. 01. Images generated for this page. Code: GSAP, Lenis, three.js, and a lot of small shaders.</p>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/DrawSVGPlugin.min.js"></script>
+<script src="vendor/ScrambleTextPlugin.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script type="module" src="main.js?v=3"></script>
+</body>
+</html>
