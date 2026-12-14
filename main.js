@@ -126,6 +126,12 @@ load(ac.dataset.ascii).then(img => ascii(ac, img, { cell: desk ? 9 : 7, color: '
 // invert with circular wipe
 $$('[data-invert]').forEach(b => b.addEventListener('click', e => wipe(e, () => document.documentElement.classList.toggle('inv'))));
 
+// nav colour follows the section under it
+const nav = $('.nav');
+const darkSts = [], navTone = () => nav.classList.toggle('light', darkSts.some(t => t.isActive));
+$$('[data-dark]').forEach(sec => darkSts.push(ScrollTrigger.create({ trigger: sec, start: 'top 36px', end: 'bottom 36px', onToggle: navTone })));
+navTone();
+
 // recompute after images/fonts settle
 addEventListener('load', () => ScrollTrigger.refresh());
 document.fonts.ready.then(() => ScrollTrigger.refresh());

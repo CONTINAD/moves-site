@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%232430F0%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2214%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22 font-weight=%22700%22%3E26%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="vendor/lenis.css">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -22,7 +22,7 @@
 
 <main id="top">
 
-<section class="hero">
+<section data-dark class="hero">
   <canvas class="hero-bg" data-flow aria-hidden="true"></canvas>
   <div class="hero-in">
     <p class="hero-k"><span>Vol. 01</span><span>Built in one night</span><span>Every effect on this page is live</span></p>
@@ -92,7 +92,7 @@
 </section>
 
 <!-- 04 particles -->
-<section class="particles">
+<section data-dark class="particles">
   <div class="idx light"><b>04</b> Particle morph · drag your cursor through the letters</div>
   <canvas data-particles></canvas>
   <p class="cap light">Fourteen thousand points sampled from the word itself. Scroll and they find the next one.</p>
@@ -121,7 +121,7 @@
 </section>
 
 <!-- 09 denoise -->
-<section class="denoise">
+<section data-dark class="denoise">
   <div class="idx"><b>09</b> Denoise · images arrive the way a diffusion model makes them</div>
   <div class="dn-grid">
     <figure><canvas data-dn="assets/out-lighthouse.jpg"></canvas><figcaption>step 30/30</figcaption></figure>
@@ -132,14 +132,14 @@
 </section>
 
 <!-- 10 spotlight + dither -->
-<section class="spot" data-spot data-cursor="Look">
+<section data-dark class="spot" data-spot data-cursor="Look">
   <canvas class="spot-base" data-dither="assets/out-serverroom.jpg"></canvas>
   <div class="rm-top"><img src="assets/out-serverroom.jpg" alt="An abandoned server room overgrown with ferns"></div>
   <div class="idx over"><b>10–11</b> Ordered dither · Spotlight reveal · move over the picture</div>
 </section>
 
 <!-- 12 marquee -->
-<section class="mq" data-marquee>
+<section data-dark class="mq" data-marquee>
   <div class="mq-track">
     <span>Smooth scroll</span><i>✳</i><span>Split reveal</span><i>✳</i><span>Particles</span><i>✳</i><span>Glass</span><i>✳</i><span>Denoise</span><i>✳</i><span>Dither</span><i>✳</i><span>Kinetic type</span><i>✳</i><span>Magnetic</span><i>✳</i>
   </div>
@@ -167,7 +167,7 @@
 </section>
 
 <!-- 15 ascii -->
-<section class="ascii">
+<section data-dark class="ascii">
   <div class="ascii-txt">
     <div class="idx light"><b>15</b> ASCII render · live, from a photograph</div>
     <h2 data-split>Same pixels, <span class="mu">different alphabet.</span></h2>
@@ -208,7 +208,7 @@
 
 </main>
 
-<footer class="foot">
+<footer data-dark class="foot">
   <div class="idx light"><b>18–30</b> Lenis · cursor · magnetic · grain · spin badge · view transition · parallax · CSS scroll timeline (the bar up top) · flow field · loader · live fps and clock</div>
   <h2 class="foot-h">Make fewer things.<br><span class="mu">Make them move.</span></h2>
   <div class="foot-row">
@@ -224,6 +224,6 @@
 <script src="vendor/DrawSVGPlugin.min.js"></script>
 <script src="vendor/ScrambleTextPlugin.min.js"></script>
 <script src="vendor/lenis.min.js"></script>
-<script type="module" src="main.js?v=3"></script>
+<script type="module" src="main.js?v=4"></script>
 </body>
 </html>
